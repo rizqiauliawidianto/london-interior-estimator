@@ -1,0 +1,1914 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Commission Dossier &amp; Fee Guide | Boutique Design London</title>
+  <meta name="description" content="Interactive London interior design commission dossier, BIID studio fee breakdown, FF&amp;E curation guide, UK VAT toggle, and RIBA Stages 0-6 timeline for Boutique Design (Richmond TW9 &amp; Prime London).">
+  <style>
+    :root {
+      /* Sampled directly from boutiquedesign.co.uk (#f7f4ee, #1f687c, #7eb0b1) + ochre accent from Our Story interior */
+      --paper: #f7f4ee;
+      --paper-deep: #efeae0;
+      --folio: #ffffff;
+      --teal: #1f687c;
+      --teal-deep: #144958;
+      --teal-ink: #113a46;
+      --teal-soft: #e6eff0;
+      --teal-muted: #517d85;
+      --teal-line: rgba(31, 104, 124, 0.28);
+      --teal-line-strong: rgba(31, 104, 124, 0.58);
+      --ochre: #b57d32;
+      --ochre-bg: #f8f0e1;
+      --ochre-ink: #744c12;
+      --sage: #255b4b;
+      --sage-bg: #e9f2ee;
+      --ink: #1b2427;
+      --ink-muted: #4b5a5f;
+      --font-serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+      --font-sans: "Helvetica Neue", "Avenir Next", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-weight: 400;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, a[href], input[type="range"], input[type="checkbox"], label {
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--teal);
+      outline-offset: 2px;
+    }
+
+    /* Editorial Masthead directly echoing boutiquedesign.co.uk */
+    header.masthead {
+      background: var(--paper);
+      border-bottom: 1px solid var(--teal);
+      padding: 20px 32px;
+    }
+
+    .masthead-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .wordmark-group {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .wordmark {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: 28px;
+      letter-spacing: -0.01em;
+      color: var(--teal);
+      text-decoration: none;
+      line-height: 1;
+    }
+
+    .wordmark-note {
+      font-size: 12px;
+      color: var(--teal-muted);
+      letter-spacing: 0.04em;
+    }
+
+    nav.mast-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 13.5px;
+    }
+
+    nav.mast-nav a {
+      color: var(--teal);
+      text-decoration: none;
+      padding-bottom: 2px;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    nav.mast-nav a:hover,
+    nav.mast-nav a.current {
+      color: var(--teal-ink);
+      border-bottom-color: var(--teal);
+    }
+
+    .proto-inline {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      border-left: 1px solid var(--teal-line);
+      padding-left: 18px;
+    }
+
+    .proto-inline a {
+      color: var(--teal-deep);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    main {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 30px 32px 52px;
+    }
+
+    /* Asymmetric Editorial Opening Band (matches Our Story gallery proportion) */
+    .opening-band {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(300px, 0.85fr);
+      gap: 44px;
+      align-items: start;
+      padding-bottom: 30px;
+      border-bottom: 1px solid var(--teal-line-strong);
+      margin-bottom: 30px;
+    }
+
+    .opening-kicker {
+      font-size: 11.5px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--teal-muted);
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .opening-band h1 {
+      font-family: var(--font-sans);
+      font-weight: 300;
+      font-size: clamp(2rem, 3.4vw, 2.9rem);
+      line-height: 1.14;
+      letter-spacing: -0.02em;
+      color: var(--teal-ink);
+      margin: 0 0 16px;
+    }
+
+    .opening-lead {
+      font-size: 15.5px;
+      font-weight: 300;
+      color: var(--ink-muted);
+      max-width: 580px;
+      margin: 0 0 28px;
+    }
+
+    /* Numbered Architectural Showcase Index (replaces generic SaaS pill buttons!) */
+    .showcase-heading {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 8px;
+    }
+
+    .showcase-index {
+      border-top: 1px solid var(--teal-line);
+    }
+
+    .showcase-row {
+      width: 100%;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--teal-line);
+      padding: 11px 8px;
+      display: grid;
+      grid-template-columns: 32px minmax(0, 1fr) auto auto;
+      align-items: baseline;
+      gap: 14px;
+      text-align: left;
+      font-family: inherit;
+      color: var(--ink);
+      transition: background 0.15s ease, padding-left 0.15s ease;
+    }
+
+    .showcase-row:hover {
+      background: var(--teal-soft);
+      padding-left: 12px;
+    }
+
+    .showcase-row.active {
+      background: var(--teal);
+      color: #ffffff;
+      padding-left: 12px;
+    }
+
+    .sr-num {
+      font-size: 11.5px;
+      font-variant-numeric: tabular-nums;
+      color: var(--teal-muted);
+    }
+
+    .showcase-row.active .sr-num { color: #b7d7dc; }
+
+    .sr-name {
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .sr-loc {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .showcase-row.active .sr-loc { color: #d9ecee; }
+
+    .sr-area {
+      font-size: 12.5px;
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+      color: var(--teal-deep);
+    }
+
+    .showcase-row.active .sr-area { color: #ffffff; }
+
+    /* Right Editorial Material & Spatial Plate (Inspired by Boutique Design's bold colour & tactile curation) */
+    .material-plate {
+      border: 1px solid var(--teal-line-strong);
+      background: var(--folio);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .plate-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid var(--teal-line);
+      padding-bottom: 10px;
+    }
+
+    .plate-title {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 18px;
+      color: var(--teal-ink);
+    }
+
+    .plate-code {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--teal-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Live Modernist Colour & Material Board */
+    .swatch-board {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      height: 138px;
+      gap: 5px;
+    }
+
+    .swatch-tile {
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      padding: 0;
+      transition: background-color 0.25s ease;
+    }
+
+    .swatch-caption {
+      width: 100%;
+      font-size: 9.5px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      font-weight: 600;
+      padding: 5px 6px;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .plate-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--teal-line);
+      padding-top: 12px;
+      gap: 12px;
+    }
+
+    .pm-label {
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--teal-muted);
+      display: block;
+    }
+
+    .pm-val {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--teal-ink);
+      display: block;
+      margin-top: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .plate-caption {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin: 0;
+      border-top: 1px solid var(--teal-line);
+      padding-top: 12px;
+      font-style: italic;
+      font-family: var(--font-serif);
+    }
+
+    /* Main Workspace: Flat Architectural Specification Sheet (Left) + Sharp Printed Folio Ledger (Right) */
+    .dossier-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(360px, 0.88fr);
+      gap: 44px;
+      align-items: start;
+    }
+
+    .spec-sheet {
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
+
+    .spec-section {
+      border-top: 1px solid var(--teal);
+      padding-top: 18px;
+    }
+
+    .spec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .spec-title {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--teal-ink);
+      margin: 0;
+    }
+
+    .spec-val-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .spec-val {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--teal);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hairline-switch {
+      display: inline-flex;
+      border: 1px solid var(--teal);
+      background: transparent;
+    }
+
+    .hairline-switch button {
+      border: none;
+      background: transparent;
+      color: var(--teal);
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .hairline-switch button.active {
+      background: var(--teal);
+      color: #ffffff;
+    }
+
+    /* Architectural List Selector for Service Depth (NO identical 2x2 SaaS boxes!) */
+    .depth-list {
+      border-top: 1px solid var(--teal-line);
+    }
+
+    .depth-item {
+      width: 100%;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--teal-line);
+      border-left: 3px solid transparent;
+      padding: 13px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      text-align: left;
+      font-family: inherit;
+      color: var(--ink);
+      transition: background 0.15s ease, border-left-color 0.15s ease;
+    }
+
+    .depth-item:hover {
+      background: var(--teal-soft);
+    }
+
+    .depth-item.active {
+      background: var(--folio);
+      border-left-color: var(--teal);
+    }
+
+    .depth-name {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--teal-ink);
+      display: block;
+    }
+
+    .depth-desc {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      display: block;
+      margin-top: 2px;
+    }
+
+    .depth-band {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--teal);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Range & Architectural Matrix */
+    .range-wrap {
+      margin-bottom: 20px;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--teal);
+      height: 4px;
+    }
+
+    .range-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-top: 5px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .matrix-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--teal-line);
+      border-left: 1px solid var(--teal-line);
+    }
+
+    .matrix-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--teal-line);
+      border-left: 1px solid var(--teal-line);
+    }
+
+    .matrix-cell {
+      background: transparent;
+      border: none;
+      border-right: 1px solid var(--teal-line);
+      border-bottom: 1px solid var(--teal-line);
+      padding: 12px 14px;
+      text-align: left;
+      font-family: inherit;
+      color: var(--ink);
+      transition: background 0.15s ease;
+    }
+
+    .matrix-cell:hover {
+      background: var(--teal-soft);
+    }
+
+    .matrix-cell.active {
+      background: var(--teal);
+      color: #ffffff;
+    }
+
+    .mc-title {
+      font-size: 13px;
+      font-weight: 600;
+      display: block;
+      color: var(--teal-ink);
+    }
+
+    .mc-sub {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      display: block;
+      margin-top: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .matrix-cell.active .mc-title { color: #ffffff; }
+    .matrix-cell.active .mc-sub { color: #d3e7ea; }
+
+    .sub-matrix-label {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--teal-muted);
+      font-weight: 600;
+      margin: 18px 0 8px;
+    }
+
+    .advisory-note {
+      margin-top: 14px;
+      padding: 11px 14px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      border-left: 3px solid var(--ochre);
+      background: var(--ochre-bg);
+      color: var(--ochre-ink);
+    }
+
+    .advisory-note.standard {
+      border-left-color: var(--sage);
+      background: var(--sage-bg);
+      color: var(--sage);
+    }
+
+    /* Sharp Ledger Checklist */
+    .craft-list {
+      margin-top: 16px;
+      border-top: 1px solid var(--teal-line);
+    }
+
+    .craft-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 6px;
+      border-bottom: 1px solid var(--teal-line);
+      transition: background 0.15s ease;
+    }
+
+    .craft-row:hover {
+      background: var(--teal-soft);
+    }
+
+    .craft-left {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+    }
+
+    .craft-left input[type="checkbox"] {
+      margin-top: 3px;
+      width: 16px;
+      height: 16px;
+      accent-color: var(--teal);
+      flex-shrink: 0;
+    }
+
+    .craft-name {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+      display: block;
+    }
+
+    .craft-desc {
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: block;
+    }
+
+    .craft-amt {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--teal-deep);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Right Sticky Printed Studio Folio Ledger */
+    .folio-ledger {
+      position: sticky;
+      top: 20px;
+      background: var(--folio);
+      border: 1px solid var(--teal);
+    }
+
+    .folio-head {
+      background: var(--teal);
+      color: #ffffff;
+      padding: 15px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .folio-head-title {
+      font-size: 11px;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .folio-vat-switch {
+      display: inline-flex;
+      border: 1px solid rgba(255, 255, 255, 0.55);
+    }
+
+    .folio-vat-switch button {
+      border: none;
+      background: transparent;
+      color: #d7eaed;
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 8px;
+    }
+
+    .folio-vat-switch button.active {
+      background: #ffffff;
+      color: var(--teal-ink);
+    }
+
+    .folio-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .folio-total-label {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--teal-muted);
+      font-weight: 600;
+    }
+
+    .folio-total {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 2.5vw, 2.2rem);
+      font-weight: 400;
+      color: var(--teal-ink);
+      line-height: 1.15;
+      margin: 4px 0 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .folio-sub {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+
+    .prop-bar {
+      height: 7px;
+      display: flex;
+      background: var(--paper-deep);
+      margin-top: 12px;
+    }
+
+    .pb-build { background: var(--teal); transition: width 0.2s ease; }
+    .pb-ffe   { background: var(--ochre); transition: width 0.2s ease; }
+    .pb-fee   { background: var(--sage); transition: width 0.2s ease; }
+    .pb-cont  { background: #9aa7aa; transition: width 0.2s ease; }
+
+    .prop-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 7px;
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .pl-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .pl-sq {
+      width: 8px;
+      height: 8px;
+      display: inline-block;
+    }
+
+    /* Itemised Ledger Table */
+    .ledger-table {
+      width: 100%;
+      border-collapse: collapse;
+      border-top: 1px solid var(--teal-line-strong);
+      border-bottom: 1px solid var(--teal-line-strong);
+      font-size: 12.5px;
+    }
+
+    .ledger-table td {
+      padding: 8px 0;
+      border-bottom: 1px solid var(--teal-line);
+    }
+
+    .ledger-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .ledger-table td:first-child {
+      color: var(--ink-muted);
+    }
+
+    .ledger-table td:last-child {
+      text-align: right;
+      font-weight: 600;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .ledger-table tr.vat-row td:first-child {
+      color: var(--teal-ink);
+      font-weight: 600;
+    }
+
+    .ledger-table tr.vat-row td:last-child {
+      color: var(--teal);
+    }
+
+    /* Proportional RIBA Stages 0-6 Programme (Visual Gantt Bars!) */
+    .riba-section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 10px;
+    }
+
+    .riba-label {
+      font-size: 11px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--teal-ink);
+    }
+
+    .riba-total-wks {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--teal);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .gantt-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .gantt-row {
+      display: grid;
+      grid-template-columns: 112px minmax(0, 1fr) 54px;
+      align-items: center;
+      gap: 10px;
+      font-size: 11.5px;
+    }
+
+    .gantt-name {
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .gantt-track {
+      height: 8px;
+      background: var(--paper-deep);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .gantt-fill {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      background: var(--teal);
+      transition: left 0.2s ease, width 0.2s ease;
+    }
+
+    .gantt-fill.plan-accent {
+      background: var(--ochre);
+    }
+
+    .gantt-wks {
+      text-align: right;
+      font-weight: 600;
+      color: var(--teal-ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* BIID Fee & Statutory Inspector */
+    .biid-block {
+      background: var(--paper);
+      border: 1px solid var(--teal-line);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .biid-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-bottom: 1px solid var(--teal-line);
+    }
+
+    .biid-tab {
+      border: none;
+      border-bottom: 2px solid transparent;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 6px 4px 8px;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .biid-tab.active {
+      color: var(--teal-ink);
+      border-bottom-color: var(--teal);
+    }
+
+    .biid-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .bm-label {
+      font-size: 10.5px;
+      color: var(--ink-muted);
+      display: block;
+    }
+
+    .bm-val {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--teal-ink);
+      font-variant-numeric: tabular-nums;
+      display: block;
+      margin-top: 2px;
+    }
+
+    .biid-note {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      line-height: 1.48;
+      margin: 0;
+    }
+
+    /* Actions */
+    .action-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: var(--teal);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 13.5px;
+      letter-spacing: 0.02em;
+      padding: 13px 16px;
+      border: 1px solid var(--teal);
+      transition: background 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--teal-deep);
+    }
+
+    .action-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--teal-ink);
+      border: 1px solid var(--teal-line-strong);
+      padding: 10px 12px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-outline:hover {
+      background: var(--teal-soft);
+      border-color: var(--teal);
+    }
+
+    .copy-status {
+      font-size: 12px;
+      color: var(--sage);
+      font-weight: 600;
+      min-height: 16px;
+      text-align: center;
+    }
+
+    .folio-disclaimer {
+      font-size: 11px;
+      color: var(--ink-muted);
+      line-height: 1.5;
+      border-top: 1px solid var(--teal-line);
+      padding-top: 12px;
+      margin: 0;
+    }
+
+    /* Editorial Colophon Footer */
+    footer.colophon {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 24px 32px 44px;
+      border-top: 1px solid var(--teal);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    footer.colophon strong {
+      color: var(--teal-ink);
+      font-weight: 600;
+    }
+
+    footer.colophon a {
+      color: var(--teal);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    @media (max-width: 980px) {
+      .opening-band, .dossier-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      .folio-ledger {
+        position: static;
+      }
+    }
+
+    @media (max-width: 640px) {
+      header.masthead { padding: 16px 18px; }
+      main { padding: 24px 18px 40px; }
+      footer.colophon { padding: 20px 18px 36px; }
+      .proto-inline { border-left: none; padding-left: 0; }
+      .showcase-row { grid-template-columns: 24px minmax(0, 1fr) auto; }
+      .sr-loc { display: none; }
+      .matrix-2, .matrix-3 { grid-template-columns: 1fr; }
+      .biid-metrics { grid-template-columns: 1fr; }
+      .action-row { grid-template-columns: 1fr; }
+      .gantt-row { grid-template-columns: 96px minmax(0, 1fr) 48px; }
+    }
+
+    @media print {
+      header.masthead nav, .showcase-index, .action-stack, .proto-inline { display: none !important; }
+      body { background: #ffffff; }
+      .opening-band, .dossier-grid { grid-template-columns: 1fr; }
+      .folio-ledger { border: 1px solid #333333; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="wordmark-group">
+        <a class="wordmark" href="#commission-dossier">Boutique Design</a>
+        <span class="wordmark-note">Richmond TW9 &middot; London Interior Architecture</span>
+      </div>
+      <nav class="mast-nav" aria-label="Dossier navigation">
+        <a href="#showcase-index" class="current">Projects</a>
+        <a href="#specification">Specification</a>
+        <a href="#fee-ledger">Fee Ledger</a>
+        <a href="tel:+442079987343">+44 (0)207 998 73 43</a>
+        <span class="proto-inline">
+          Concept prototype by <a href="https://rizqiauliawidianto.github.io" target="_blank" rel="noopener">Rizqi Aulia Widianto</a> &middot;
+          <a href="https://github.com/rizqiauliawidianto/london-interior-estimator" target="_blank" rel="noopener">Source</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="commission-dossier">
+    <section class="opening-band" id="showcase-index">
+      <div>
+        <div class="opening-kicker">Private Residential Commission Guide &middot; Est. 2004</div>
+        <h1>Plan your London interior refurbishment, FF&amp;E budget, and RIBA programme.</h1>
+        <p class="opening-lead">Select a Boutique Design London reference residence or configure your footprint, borough heritage context, and turnkey depth before booking a studio presentation with Lydia at 63B Sandycombe Road.</p>
+
+        <div class="showcase-heading">Reference Residences</div>
+        <div class="showcase-index" id="presetList">
+          <button type="button" class="showcase-row active" data-preset="marylebone">
+            <span class="sr-num">01</span>
+            <span class="sr-name">Marylebone Residence</span>
+            <span class="sr-loc">Westminster W1 &middot; Leasehold</span>
+            <span class="sr-area">165 m&sup2;</span>
+          </button>
+          <button type="button" class="showcase-row" data-preset="eaton">
+            <span class="sr-num">02</span>
+            <span class="sr-name">Eaton Place</span>
+            <span class="sr-loc">Belgravia SW1X &middot; Turnkey</span>
+            <span class="sr-area">210 m&sup2;</span>
+          </button>
+          <button type="button" class="showcase-row" data-preset="ennismore">
+            <span class="sr-num">03</span>
+            <span class="sr-name">Ennismore Mews</span>
+            <span class="sr-loc">Knightsbridge SW7 &middot; Mews</span>
+            <span class="sr-area">135 m&sup2;</span>
+          </button>
+          <button type="button" class="showcase-row" data-preset="richmond">
+            <span class="sr-num">04</span>
+            <span class="sr-name">Richmond Residence</span>
+            <span class="sr-loc">Richmond TW9 &middot; Conservation</span>
+            <span class="sr-area">240 m&sup2;</span>
+          </button>
+          <button type="button" class="showcase-row" data-preset="springgrove">
+            <span class="sr-num">05</span>
+            <span class="sr-name">Spring Grove Road</span>
+            <span class="sr-loc">Richmond Hill TW10 &middot; Key Rooms</span>
+            <span class="sr-area">180 m&sup2;</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="material-plate" aria-label="Curated studio material direction">
+        <div class="plate-header">
+          <span class="plate-title" id="plateTitle">Marylebone Residence</span>
+          <span class="plate-code" id="plateCode">W1 &middot; BIID / RIBA 0-6</span>
+        </div>
+
+        <div class="swatch-board" id="swatchBoard" aria-hidden="true">
+          <div class="swatch-tile" id="sw1" style="background:#1f687c;"><span class="swatch-caption" id="sw1Txt">Petrol Lacquer</span></div>
+          <div class="swatch-tile" id="sw2" style="background:#b57d32;"><span class="swatch-caption" id="sw2Txt">Ochre Velvet</span></div>
+          <div class="swatch-tile" id="sw3" style="background:#d6cec2;"><span class="swatch-caption" id="sw3Txt">Honed Stone</span></div>
+          <div class="swatch-tile" id="sw4" style="background:#384245;"><span class="swatch-caption" id="sw4Txt">Smoked Oak</span></div>
+        </div>
+
+        <div class="plate-meta-grid">
+          <div>
+            <span class="pm-label">Footprint</span>
+            <span class="pm-val" id="plateArea">165 m&sup2;</span>
+          </div>
+          <div>
+            <span class="pm-label">FF&amp;E Direction</span>
+            <span class="pm-val" id="plateFfe">Bespoke Modernist</span>
+          </div>
+          <div>
+            <span class="pm-label">Est. Programme</span>
+            <span class="pm-val" id="plateWks">34-51 wks</span>
+          </div>
+        </div>
+
+        <p class="plate-caption" id="plateQuote">
+          Modernist proportion, bold colour composition, and sequenced London site execution from initial brief to final dressing.
+        </p>
+      </div>
+    </section>
+
+    <div class="dossier-grid" id="specification">
+      <section class="spec-sheet" aria-label="Project specification controls">
+        <div class="spec-section">
+          <div class="spec-head">
+            <h2 class="spec-title">I. Commission Depth</h2>
+            <span class="spec-val" id="rateLabel">&pound;2,422-&pound;3,540 / m&sup2;</span>
+          </div>
+          <div class="depth-list" id="serviceList">
+            <button type="button" class="depth-item" data-service="concept">
+              <span>
+                <span class="depth-name">Concept &amp; Styling Refresh</span>
+                <span class="depth-desc">Spatial plan, modernist colour scheme, decorative lighting &amp; FF&amp;E schedule</span>
+              </span>
+              <span class="depth-band">&pound;750-&pound;1,200 / m&sup2;</span>
+            </button>
+            <button type="button" class="depth-item active" data-service="full">
+              <span>
+                <span class="depth-name">Full Interior Architecture</span>
+                <span class="depth-desc">Back-to-brick remodel, technical RIBA Stage 4 drawings, joinery &amp; spa bathrooms</span>
+              </span>
+              <span class="depth-band">&pound;1,950-&pound;2,850 / m&sup2;</span>
+            </button>
+            <button type="button" class="depth-item" data-service="turnkey">
+              <span>
+                <span class="depth-name">Prime Turnkey Residence</span>
+                <span class="depth-desc">Complete architectural build, bespoke furniture, art curation, fresh linen &amp; handover</span>
+              </span>
+              <span class="depth-band">&pound;2,900-&pound;4,100 / m&sup2;</span>
+            </button>
+            <button type="button" class="depth-item" data-service="suite">
+              <span>
+                <span class="depth-name">Key Rooms Commission (2-3 Rooms)</span>
+                <span class="depth-desc">Focused transformation of reception, kitchen-dining, or primary bedroom suite</span>
+              </span>
+              <span class="depth-band">&pound;1,450-&pound;2,200 / m&sup2;</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="spec-section">
+          <div class="spec-head">
+            <h2 class="spec-title">II. Footprint, Borough &amp; Tenure</h2>
+            <div class="spec-val-group">
+              <span class="spec-val" id="areaSqmLabel">165 m&sup2; (1,776 sq ft)</span>
+              <div class="hairline-switch" id="unitToggle" role="group" aria-label="Floor area unit switch">
+                <button type="button" class="active" data-unit="sqm">m&sup2;</button>
+                <button type="button" data-unit="sqft">sq ft</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="range-wrap">
+            <input type="range" id="sqmSlider" min="45" max="420" step="5" value="165" aria-label="Internal floor area">
+            <div class="range-ticks">
+              <span id="scaleMin">45 m&sup2; (485 sq ft)</span>
+              <span id="scaleMid">230 m&sup2; (2,475 sq ft)</span>
+              <span id="scaleMax">420 m&sup2; (4,520 sq ft)</span>
+            </div>
+          </div>
+
+          <div class="matrix-2" id="boroughGrid">
+            <button type="button" class="matrix-cell active" data-borough="marylebone">
+              <span class="mc-title">Marylebone / Mayfair (W1)</span>
+              <span class="mc-sub">1.15x Westminster CPZ &amp; mansion block rules</span>
+            </button>
+            <button type="button" class="matrix-cell" data-borough="belgravia">
+              <span class="mc-title">Belgravia / Knightsbridge (SW1/SW7)</span>
+              <span class="mc-sub">1.20x Prime estate access &amp; heritage craft</span>
+            </button>
+            <button type="button" class="matrix-cell" data-borough="richmond">
+              <span class="mc-title">Richmond / Kew (TW9/TW10)</span>
+              <span class="mc-sub">1.00x Local studio base &middot; Victorian/Edwardian</span>
+            </button>
+            <button type="button" class="matrix-cell" data-borough="chelsea">
+              <span class="mc-title">Chelsea / Kensington (SW3/W8)</span>
+              <span class="mc-sub">1.16x RBKC logistics &amp; bespoke joinery</span>
+            </button>
+          </div>
+
+          <div class="sub-matrix-label">Heritage &amp; Property Tenure</div>
+          <div class="matrix-2" id="heritageGrid">
+            <button type="button" class="matrix-cell" data-heritage="standard">
+              <span class="mc-title">Non-Listed / Contemporary</span>
+              <span class="mc-sub">Standard Building Control pathway</span>
+            </button>
+            <button type="button" class="matrix-cell active" data-heritage="listed">
+              <span class="mc-title">Conservation Area / Grade II Listed</span>
+              <span class="mc-sub">+8-13 wks council consent &amp; heritage detailing</span>
+            </button>
+          </div>
+
+          <div class="matrix-2" id="tenureGrid" style="margin-top:8px;">
+            <button type="button" class="matrix-cell" data-tenure="freehold">
+              <span class="mc-title">Freehold House / Mews</span>
+              <span class="mc-sub">Direct owner control (Party Wall if structural)</span>
+            </button>
+            <button type="button" class="matrix-cell active" data-tenure="leasehold">
+              <span class="mc-title">Leasehold Mansion Flat</span>
+              <span class="mc-sub">+&pound;4k-&pound;8k Licence to Alter &amp; acoustic compliance</span>
+            </button>
+          </div>
+
+          <div class="advisory-note" id="heritageBanner">
+            <strong>Westminster City Council Advisory:</strong> Conservation Area or Grade II Listed status adds ~8-13 weeks at RIBA Stage 3, plus Freeholder Licence to Alter surveyor fees for leasehold flats.
+          </div>
+        </div>
+
+        <div class="spec-section">
+          <div class="spec-head">
+            <h2 class="spec-title">III. FF&amp;E Curation &amp; Specialist Craft</h2>
+            <span class="spec-val" id="specCountLabel">Bespoke Modernist &middot; 2 craft</span>
+          </div>
+
+          <div class="matrix-3" id="ffeTierGrid">
+            <button type="button" class="matrix-cell" data-ffetier="curated">
+              <span class="mc-title">Curated Contemporary</span>
+              <span class="mc-sub">0.85x &middot; Refined UK &amp; EU makers</span>
+            </button>
+            <button type="button" class="matrix-cell active" data-ffetier="modernist">
+              <span class="mc-title">Bespoke Modernist</span>
+              <span class="mc-sub">1.00x &middot; Bold colour &amp; custom pieces</span>
+            </button>
+            <button type="button" class="matrix-cell" data-ffetier="collector">
+              <span class="mc-title">Collector / Gallery</span>
+              <span class="mc-sub">1.35x &middot; Commissioned art &amp; couture</span>
+            </button>
+          </div>
+
+          <div class="craft-list">
+            <label class="craft-row">
+              <span class="craft-left">
+                <input type="checkbox" id="optJoinery" checked>
+                <span>
+                  <span class="craft-name">Bespoke Architectural Joinery &amp; Wardrobes</span>
+                  <span class="craft-desc">Floor-to-ceiling lacquered cabinetry, fluted timber &amp; library walls</span>
+                </span>
+              </span>
+              <span class="craft-amt">+&pound;18k-&pound;34k</span>
+            </label>
+            <label class="craft-row">
+              <span class="craft-left">
+                <input type="checkbox" id="optLighting" checked>
+                <span>
+                  <span class="craft-name">Architectural Lighting, Lutron &amp; Smart AV</span>
+                  <span class="craft-desc">Scene dimming, concealed coving &amp; plaster-in architectural acoustics</span>
+                </span>
+              </span>
+              <span class="craft-amt">+&pound;9.5k-&pound;18k</span>
+            </label>
+            <label class="craft-row">
+              <span class="craft-left">
+                <input type="checkbox" id="optStone">
+                <span>
+                  <span class="craft-name">Bookmatched Natural Stone &amp; Spa Bathrooms</span>
+                  <span class="craft-desc">Marble slabs, hydronic underfloor heating &amp; unlacquered brassware</span>
+                </span>
+              </span>
+              <span class="craft-amt">+&pound;16k-&pound;30k</span>
+            </label>
+            <label class="craft-row">
+              <span class="craft-left">
+                <input type="checkbox" id="optTurnkeyDress">
+                <span>
+                  <span class="craft-name">White-Glove Turnkey Dressing &amp; Art Curation</span>
+                  <span class="craft-desc">Bespoke upholstery, rugs, fresh bedding, flowers &amp; champagne handover</span>
+                </span>
+              </span>
+              <span class="craft-amt">+&pound;12k-&pound;24k</span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <aside class="folio-ledger" id="fee-ledger" aria-label="Commission fee and budget ledger">
+        <div class="folio-head">
+          <span class="folio-head-title">Estimated Commission Ledger</span>
+          <div class="folio-vat-switch" id="vatToggle" role="group" aria-label="UK VAT toggle">
+            <button type="button" data-vat="excl">Excl. VAT</button>
+            <button type="button" class="active" data-vat="incl">Incl. 20% VAT</button>
+          </div>
+        </div>
+
+        <div class="folio-body">
+          <div>
+            <div class="folio-total-label" id="budgetKicker">Total Project Guide (Incl. 20% UK VAT)</div>
+            <p class="folio-total" id="totalRange">&pound;768,000 - &pound;1,153,000</p>
+            <div class="folio-sub" id="timelineLine">Est. RIBA Stages 0-6: 34-51 weeks (incl. heritage consent)</div>
+
+            <div class="prop-bar" aria-hidden="true">
+              <div class="pb-build" id="segBuild" style="width:63%"></div>
+              <div class="pb-ffe" id="segFfe" style="width:17%"></div>
+              <div class="pb-fee" id="segFee" style="width:10%"></div>
+              <div class="pb-cont" id="segCont" style="width:10%"></div>
+            </div>
+            <div class="prop-legend">
+              <span class="pl-item"><span class="pl-sq" style="background:var(--teal)"></span>Build &amp; Joinery</span>
+              <span class="pl-item"><span class="pl-sq" style="background:var(--ochre)"></span>FF&amp;E</span>
+              <span class="pl-item"><span class="pl-sq" style="background:var(--sage)"></span>Design Fee</span>
+              <span class="pl-item"><span class="pl-sq" style="background:#9aa7aa"></span>Contingency</span>
+            </div>
+          </div>
+
+          <table class="ledger-table" aria-label="Itemised budget allocation">
+            <tbody>
+              <tr>
+                <td>Refurbishment, trades &amp; joinery</td>
+                <td id="buildRowVal">&pound;517,500 - &pound;773,000</td>
+              </tr>
+              <tr>
+                <td>FF&amp;E furniture, lighting &amp; textiles</td>
+                <td id="ffeRowVal">&pound;132,000 - &pound;209,500</td>
+              </tr>
+              <tr>
+                <td id="feeRowLabel">Boutique Design studio fee (~10%)</td>
+                <td id="feeRowVal">&pound;58,000 - &pound;78,500</td>
+              </tr>
+              <tr>
+                <td>Recommended contingency (10%)</td>
+                <td id="contRowVal">&pound;70,500 - &pound;106,000</td>
+              </tr>
+              <tr class="vat-row">
+                <td id="vatRowLabel">Includes 20% UK VAT across works &amp; fees</td>
+                <td id="vatRowVal">&pound;129,500 - &pound;194,500</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div>
+            <div class="riba-section-head">
+              <span class="riba-label">RIBA Stages 0-6 Programme</span>
+              <span class="riba-total-wks" id="ribaTotalWks">34-51 wks total</span>
+            </div>
+            <div class="gantt-list">
+              <div class="gantt-row">
+                <span class="gantt-name">0-2 Brief &amp; Concept</span>
+                <div class="gantt-track"><div class="gantt-fill" id="barConcept" style="left:0%;width:12%;"></div></div>
+                <span class="gantt-wks" id="stConcept">4-6w</span>
+              </div>
+              <div class="gantt-row">
+                <span class="gantt-name">3 Planning / LTA</span>
+                <div class="gantt-track"><div class="gantt-fill plan-accent" id="barPlan" style="left:12%;width:25%;"></div></div>
+                <span class="gantt-wks" id="stPlan">8-13w</span>
+              </div>
+              <div class="gantt-row">
+                <span class="gantt-name">4 Tech &amp; Tender</span>
+                <div class="gantt-track"><div class="gantt-fill" id="barTech" style="left:37%;width:16%;"></div></div>
+                <span class="gantt-wks" id="stTech">6-8w</span>
+              </div>
+              <div class="gantt-row">
+                <span class="gantt-name">5-6 Build &amp; Dress</span>
+                <div class="gantt-track"><div class="gantt-fill" id="barBuild" style="left:53%;width:47%;"></div></div>
+                <span class="gantt-wks" id="stBuild">16-24w</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="biid-block">
+            <div class="biid-tabs" id="feeViewTabs" role="tablist" aria-label="BIID studio fee views">
+              <button type="button" class="biid-tab active" data-feeview="stages" role="tab" aria-selected="true">RIBA Fee Split</button>
+              <button type="button" class="biid-tab" data-feeview="metrics" role="tab" aria-selected="false">Rate &amp; Trade Offset</button>
+              <button type="button" class="biid-tab" data-feeview="statutory" role="tab" aria-selected="false">London Statutory</button>
+            </div>
+
+            <div class="biid-metrics">
+              <div>
+                <span class="bm-label" id="kpi1Label">Stage 0-2 (25%)</span>
+                <span class="bm-val" id="kpi1Val">&pound;17.1k</span>
+              </div>
+              <div>
+                <span class="bm-label" id="kpi2Label">Stage 3-4 (35%)</span>
+                <span class="bm-val" id="kpi2Val">&pound;23.9k</span>
+              </div>
+              <div>
+                <span class="bm-label" id="kpi3Label">Stage 5-6 (40%)</span>
+                <span class="bm-val" id="kpi3Val">&pound;27.3k</span>
+              </div>
+            </div>
+
+            <p class="biid-note" id="feeViewNote">
+              BIID-aligned milestone billing aligns studio fee drawdowns to RIBA concept sign-off, Stage 4 tender issue, and final turnkey dressing handover.
+            </p>
+          </div>
+
+          <div class="action-stack">
+            <a class="btn-primary" id="emailCta" href="mailto:Lydia@boutiquedesign.co.uk">Send Commission Dossier to Lydia</a>
+            <div class="action-row">
+              <button type="button" class="btn-outline" id="copyBtn">Copy Written Brief</button>
+              <button type="button" class="btn-outline" id="printBtn">Print Studio PDF</button>
+            </div>
+            <div class="copy-status" id="copyStatus" aria-live="polite"></div>
+          </div>
+
+          <p class="folio-disclaimer">
+            Illustrative London planning guide only (not a binding fee proposal or contractor tender). Final fees and RIBA scope are confirmed by Boutique Design following site survey.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div>
+      <strong>Boutique Design</strong> &middot; 63B Sandycombe Road, Richmond TW9 2EP &middot;
+      <a href="mailto:Lydia@boutiquedesign.co.uk">Lydia@boutiquedesign.co.uk</a> &middot; +44 (0)207 998 73 43
+    </div>
+    <div>
+      Concept prototype prepared by <a href="https://rizqiauliawidianto.github.io" target="_blank" rel="noopener">Rizqi Aulia Widianto</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const SERVICES = {
+        concept: {
+          name: "Concept & Styling Refresh",
+          buildLow: 750, buildHigh: 1200,
+          ffeLow: 420, ffeHigh: 720,
+          feeLowSqm: 140, feeHighSqm: 195,
+          conceptWks: [3, 4], techWks: [2, 4], buildWks: [6, 10]
+        },
+        full: {
+          name: "Full Interior Architecture",
+          buildLow: 1950, buildHigh: 2850,
+          ffeLow: 580, ffeHigh: 920,
+          feeLowSqm: 315, feeHighSqm: 415,
+          conceptWks: [4, 6], techWks: [6, 8], buildWks: [16, 24]
+        },
+        turnkey: {
+          name: "Prime Turnkey Residence",
+          buildLow: 2900, buildHigh: 4100,
+          ffeLow: 880, ffeHigh: 1380,
+          feeLowSqm: 400, feeHighSqm: 515,
+          conceptWks: [5, 8], techWks: [8, 10], buildWks: [22, 34]
+        },
+        suite: {
+          name: "Key Rooms Commission (2-3 Rooms)",
+          buildLow: 1450, buildHigh: 2200,
+          ffeLow: 500, ffeHigh: 820,
+          feeLowSqm: 195, feeHighSqm: 265,
+          conceptWks: [3, 5], techWks: [4, 6], buildWks: [10, 14]
+        }
+      };
+
+      const BOROUGHS = {
+        marylebone: { name: "Marylebone / Mayfair (W1)", code: "W1", mult: 1.15, council: "Westminster City Council" },
+        belgravia:  { name: "Belgravia / Knightsbridge (SW1/SW7)", code: "SW1/SW7", mult: 1.20, council: "Westminster / RBKC Estate" },
+        richmond:   { name: "Richmond / Kew (TW9/TW10)", code: "TW9/TW10", mult: 1.00, council: "LB Richmond upon Thames" },
+        chelsea:    { name: "Chelsea / Kensington (SW3/W8)", code: "SW3/W8", mult: 1.16, council: "RBKC Planning" }
+      };
+
+      const FFE_TIERS = {
+        curated: {
+          name: "Curated Contemporary", mult: 0.85,
+          swatches: [
+            ["#5d848b", "Chalk Teal"],
+            ["#c9b89e", "Warm Linen"],
+            ["#dfd8cc", "Limestone"],
+            ["#4e5759", "Brushed Slate"]
+          ],
+          quote: "Quiet contemporary restraint combining refined UK and European makers with balanced colour accents."
+        },
+        modernist: {
+          name: "Bespoke Modernist", mult: 1.00,
+          swatches: [
+            ["#1f687c", "Petrol Lacquer"],
+            ["#b57d32", "Ochre Velvet"],
+            ["#d6cec2", "Honed Stone"],
+            ["#323c40", "Smoked Oak"]
+          ],
+          quote: "Modernist proportion, bold colour composition, and sequenced London site execution from initial brief to final dressing."
+        },
+        collector: {
+          name: "Collector / Gallery", mult: 1.35,
+          swatches: [
+            ["#144958", "Deep Aegean"],
+            ["#9e4b30", "Burnt Sienna"],
+            ["#c8a05a", "Aged Brass"],
+            ["#22282a", "Ebonised Walnut"]
+          ],
+          quote: "Gallery-calibre bespoke cabinetry, commissioned artwork, couture textiles, and white-glove ready-to-live handover."
+        }
+      };
+
+      const PRESETS = {
+        marylebone:  { title: "Marylebone Residence", service: "full", sqm: 165, borough: "marylebone", heritage: "listed", tenure: "leasehold", ffeTier: "modernist", joinery: true, lighting: true, stone: false, turnkeyDress: false },
+        eaton:       { title: "Eaton Place", service: "turnkey", sqm: 210, borough: "belgravia", heritage: "listed", tenure: "leasehold", ffeTier: "collector", joinery: true, lighting: true, stone: true, turnkeyDress: true },
+        ennismore:   { title: "Ennismore Mews", service: "full", sqm: 135, borough: "belgravia", heritage: "listed", tenure: "freehold", ffeTier: "modernist", joinery: true, lighting: true, stone: true, turnkeyDress: false },
+        richmond:    { title: "Richmond Residence", service: "full", sqm: 240, borough: "richmond", heritage: "listed", tenure: "freehold", ffeTier: "modernist", joinery: true, lighting: true, stone: false, turnkeyDress: false },
+        springgrove: { title: "Spring Grove Road", service: "suite", sqm: 180, borough: "richmond", heritage: "standard", tenure: "freehold", ffeTier: "curated", joinery: true, lighting: false, stone: false, turnkeyDress: true }
+      };
+
+      const state = {
+        preset: "marylebone",
+        title: "Marylebone Residence",
+        service: "full",
+        sqm: 165,
+        unit: "sqm",
+        borough: "marylebone",
+        heritage: "listed",
+        tenure: "leasehold",
+        ffeTier: "modernist",
+        joinery: true,
+        lighting: true,
+        stone: false,
+        turnkeyDress: false,
+        vat: "incl",
+        feeView: "stages"
+      };
+
+      const el = (id) => document.getElementById(id);
+      const fmtGBP = (n) => "\u00A3" + (Math.round(n / 500) * 500).toLocaleString("en-GB");
+      const fmtShortK = (n) => n >= 100000
+        ? "\u00A3" + Math.round(n / 1000).toLocaleString("en-GB") + "k"
+        : "\u00A3" + (n / 1000).toFixed(1) + "k";
+
+      function compute() {
+        const sv = SERVICES[state.service];
+        const bo = BOROUGHS[state.borough];
+        const ft = FFE_TIERS[state.ffeTier];
+        const vatMult = state.vat === "incl" ? 1.20 : 1.00;
+        const heritageMult = state.heritage === "listed" ? 1.08 : 1.00;
+
+        let buildLowEx = state.sqm * sv.buildLow * bo.mult * heritageMult;
+        let buildHighEx = state.sqm * sv.buildHigh * bo.mult * heritageMult;
+        let ffeLowEx = state.sqm * sv.ffeLow * bo.mult * ft.mult;
+        let ffeHighEx = state.sqm * sv.ffeHigh * bo.mult * ft.mult;
+
+        if (state.tenure === "leasehold") {
+          buildLowEx += 4000;
+          buildHighEx += 8000;
+        }
+
+        let specCount = 0;
+        if (state.joinery)      { buildLowEx += 18000; buildHighEx += 34000; specCount++; }
+        if (state.lighting)     { buildLowEx += 9500;  buildHighEx += 18000; specCount++; }
+        if (state.stone)        { buildLowEx += 16000; buildHighEx += 30000; specCount++; }
+        if (state.turnkeyDress) { ffeLowEx += 12000;   ffeHighEx += 24000;   specCount++; }
+
+        const feeLowEx = Math.max(7000, state.sqm * sv.feeLowSqm * Math.sqrt(bo.mult));
+        const feeHighEx = Math.max(10500, state.sqm * sv.feeHighSqm * Math.sqrt(bo.mult));
+
+        const subLowEx = buildLowEx + ffeLowEx + feeLowEx;
+        const subHighEx = buildHighEx + ffeHighEx + feeHighEx;
+
+        const contLowEx = subLowEx * 0.10;
+        const contHighEx = subHighEx * 0.10;
+
+        const netLowEx = subLowEx + contLowEx;
+        const netHighEx = subHighEx + contHighEx;
+
+        const buildLow = buildLowEx * vatMult, buildHigh = buildHighEx * vatMult;
+        const ffeLow = ffeLowEx * vatMult, ffeHigh = ffeHighEx * vatMult;
+        const feeLow = feeLowEx * vatMult, feeHigh = feeHighEx * vatMult;
+        const contLow = contLowEx * vatMult, contHigh = contHighEx * vatMult;
+        const totalLow = netLowEx * vatMult, totalHigh = netHighEx * vatMult;
+
+        const vatAmtLow = netLowEx * 0.20;
+        const vatAmtHigh = netHighEx * 0.20;
+        const tradeSaveLow = ffeLowEx * 0.12;
+        const tradeSaveHigh = ffeHighEx * 0.18;
+
+        const midTotal = (totalLow + totalHigh) / 2;
+        const midBuild = (buildLow + buildHigh) / 2;
+        const midFfe = (ffeLow + ffeHigh) / 2;
+        const midFee = (feeLow + feeHigh) / 2;
+        const midFeeEx = (feeLowEx + feeHighEx) / 2;
+        const effFeePct = Math.round((midFeeEx / ((buildLowEx + buildHighEx + ffeLowEx + ffeHighEx) / 2)) * 100);
+
+        const planWks = state.heritage === "listed"
+          ? [8, 13]
+          : (state.service === "concept" ? [1, 2] : [3, 5]);
+
+        const totalWksLow = sv.conceptWks[0] + planWks[0] + sv.techWks[0] + sv.buildWks[0];
+        const totalWksHigh = sv.conceptWks[1] + planWks[1] + sv.techWks[1] + sv.buildWks[1];
+
+        const midWksConcept = (sv.conceptWks[0] + sv.conceptWks[1]) / 2;
+        const midWksPlan = (planWks[0] + planWks[1]) / 2;
+        const midWksTech = (sv.techWks[0] + sv.techWks[1]) / 2;
+        const midWksBuild = (sv.buildWks[0] + sv.buildWks[1]) / 2;
+        const midWksAll = midWksConcept + midWksPlan + midWksTech + midWksBuild;
+
+        const pctBuild = Math.round((midBuild / midTotal) * 100);
+        const pctFfe = Math.round((midFfe / midTotal) * 100);
+        const pctFee = Math.round((midFee / midTotal) * 100);
+        const pctCont = Math.max(8, 100 - pctBuild - pctFfe - pctFee);
+
+        return {
+          sv, bo, ft, specCount,
+          effBuildLow: sv.buildLow * bo.mult * heritageMult,
+          effBuildHigh: sv.buildHigh * bo.mult * heritageMult,
+          buildLow, buildHigh, ffeLow, ffeHigh, feeLow, feeHigh, contLow, contHigh,
+          totalLow, totalHigh, vatAmtLow, vatAmtHigh, tradeSaveLow, tradeSaveHigh,
+          pctBuild, pctFfe, pctFee, pctCont,
+          feePerSqmEx: Math.round(midFeeEx / state.sqm),
+          midFee, midFfe, effFeePct, planWks, totalWksLow, totalWksHigh,
+          gantt: {
+            cW: (midWksConcept / midWksAll) * 100,
+            pW: (midWksPlan / midWksAll) * 100,
+            tW: (midWksTech / midWksAll) * 100,
+            bW: (midWksBuild / midWksAll) * 100
+          }
+        };
+      }
+
+      function render() {
+        const d = compute();
+        const sqft = Math.round(state.sqm * 10.7639);
+
+        // Update editorial material plate
+        el("plateTitle").textContent = state.title || (d.bo.name + " Commission");
+        el("plateCode").textContent = d.bo.code + " \u00B7 BIID / RIBA 0-6";
+        el("plateArea").textContent = state.unit === "sqm" ? state.sqm + " m\u00B2" : sqft.toLocaleString("en-GB") + " sq ft";
+        el("plateFfe").textContent = d.ft.name;
+        el("plateWks").textContent = d.totalWksLow + "-" + d.totalWksHigh + " wks";
+        el("plateQuote").textContent = d.ft.quote;
+
+        d.ft.swatches.forEach((sw, idx) => {
+          el("sw" + (idx + 1)).style.backgroundColor = sw[0];
+          el("sw" + (idx + 1) + "Txt").textContent = sw[1];
+        });
+
+        if (state.unit === "sqm") {
+          el("rateLabel").textContent = "\u00A3" + Math.round(d.effBuildLow).toLocaleString("en-GB") + "-\u00A3" + Math.round(d.effBuildHigh).toLocaleString("en-GB") + " / m\u00B2";
+          el("areaSqmLabel").textContent = state.sqm + " m\u00B2 (" + sqft.toLocaleString("en-GB") + " sq ft)";
+          el("scaleMin").textContent = "45 m\u00B2 (485 sq ft)";
+          el("scaleMid").textContent = "230 m\u00B2 (2,475 sq ft)";
+          el("scaleMax").textContent = "420 m\u00B2 (4,520 sq ft)";
+        } else {
+          const sfLow = Math.round(d.effBuildLow / 10.7639);
+          const sfHigh = Math.round(d.effBuildHigh / 10.7639);
+          el("rateLabel").textContent = "\u00A3" + sfLow + "-\u00A3" + sfHigh + " / sq ft";
+          el("areaSqmLabel").textContent = sqft.toLocaleString("en-GB") + " sq ft (" + state.sqm + " m\u00B2)";
+          el("scaleMin").textContent = "485 sq ft (45 m\u00B2)";
+          el("scaleMid").textContent = "2,475 sq ft (230 m\u00B2)";
+          el("scaleMax").textContent = "4,520 sq ft (420 m\u00B2)";
+        }
+
+        el("sqmSlider").value = state.sqm;
+        el("specCountLabel").textContent = d.ft.name + " \u00B7 " + d.specCount + " craft";
+
+        const hb = el("heritageBanner");
+        const leaseNote = state.tenure === "leasehold"
+          ? " Leasehold flat adds Freeholder Licence to Alter & acoustic floor compliance (\u00A34k-\u00A38k)."
+          : " Freehold house/mews avoids Freeholder Licence fees (allow Party Wall Award if altering shared walls).";
+        if (state.heritage === "listed") {
+          hb.className = "advisory-note";
+          hb.innerHTML = "<strong>" + d.bo.council + " Heritage Advisory:</strong> Conservation Area / Grade II Listed status typically adds 8-13 weeks at RIBA Stage 3." + leaseNote;
+        } else {
+          hb.className = "advisory-note standard";
+          hb.innerHTML = "<strong>Standard London Building Control:</strong> Non-listed interior works typically bypass full heritage planning." + leaseNote;
+        }
+
+        el("budgetKicker").textContent = state.vat === "incl"
+          ? "Total Project Guide (Incl. 20% UK VAT)"
+          : "Total Project Guide (Excl. UK VAT)";
+        el("totalRange").textContent = fmtGBP(d.totalLow) + " - " + fmtGBP(d.totalHigh);
+        el("timelineLine").textContent = "Est. RIBA Stages 0-6: " + d.totalWksLow + "-" + d.totalWksHigh + " weeks" + (state.heritage === "listed" ? " (incl. heritage consent)" : " (standard programme)");
+
+        el("segBuild").style.width = d.pctBuild + "%";
+        el("segFfe").style.width = d.pctFfe + "%";
+        el("segFee").style.width = d.pctFee + "%";
+        el("segCont").style.width = d.pctCont + "%";
+
+        el("buildRowVal").textContent = fmtGBP(d.buildLow) + " - " + fmtGBP(d.buildHigh);
+        el("ffeRowVal").textContent = fmtGBP(d.ffeLow) + " - " + fmtGBP(d.ffeHigh);
+        el("feeRowLabel").textContent = "Boutique Design studio fee (~" + d.effFeePct + "%)";
+        el("feeRowVal").textContent = fmtGBP(d.feeLow) + " - " + fmtGBP(d.feeHigh);
+        el("contRowVal").textContent = fmtGBP(d.contLow) + " - " + fmtGBP(d.contHigh);
+
+        if (state.vat === "incl") {
+          el("vatRowLabel").textContent = "Includes 20% UK VAT across works & fees";
+          el("vatRowVal").textContent = fmtGBP(d.vatAmtLow) + " - " + fmtGBP(d.vatAmtHigh);
+        } else {
+          el("vatRowLabel").textContent = "Add 20% UK VAT at invoicing";
+          el("vatRowVal").textContent = "+" + fmtGBP(d.vatAmtLow) + " - " + fmtGBP(d.vatAmtHigh);
+        }
+
+        // Proportional RIBA Gantt bars
+        el("ribaTotalWks").textContent = d.totalWksLow + "-" + d.totalWksHigh + " wks total";
+        el("stConcept").textContent = d.sv.conceptWks[0] + "-" + d.sv.conceptWks[1] + "w";
+        el("stPlan").textContent = d.planWks[0] + "-" + d.planWks[1] + "w";
+        el("stTech").textContent = d.sv.techWks[0] + "-" + d.sv.techWks[1] + "w";
+        el("stBuild").textContent = d.sv.buildWks[0] + "-" + d.sv.buildWks[1] + "w";
+
+        const g = d.gantt;
+        el("barConcept").style.left = "0%";
+        el("barConcept").style.width = g.cW.toFixed(1) + "%";
+        el("barPlan").style.left = g.cW.toFixed(1) + "%";
+        el("barPlan").style.width = g.pW.toFixed(1) + "%";
+        el("barTech").style.left = (g.cW + g.pW).toFixed(1) + "%";
+        el("barTech").style.width = g.tW.toFixed(1) + "%";
+        el("barBuild").style.left = (g.cW + g.pW + g.tW).toFixed(1) + "%";
+        el("barBuild").style.width = Math.max(10, 100 - (g.cW + g.pW + g.tW)).toFixed(1) + "%";
+
+        if (state.feeView === "stages") {
+          el("kpi1Label").textContent = "Stage 0-2 (25%)";
+          el("kpi1Val").textContent = fmtShortK(d.midFee * 0.25);
+          el("kpi2Label").textContent = "Stage 3-4 (35%)";
+          el("kpi2Val").textContent = fmtShortK(d.midFee * 0.35);
+          el("kpi3Label").textContent = "Stage 5-6 (40%)";
+          el("kpi3Val").textContent = fmtShortK(d.midFee * 0.40);
+          el("feeViewNote").textContent = "BIID-aligned milestone billing aligns studio fee drawdowns to RIBA concept sign-off, Stage 4 tender issue, and final turnkey dressing handover.";
+        } else if (state.feeView === "metrics") {
+          el("kpi1Label").textContent = "Studio Fee (ex-VAT)";
+          el("kpi1Val").textContent = "\u00A3" + d.feePerSqmEx + "/m\u00B2";
+          el("kpi2Label").textContent = "Trade Offset Est.";
+          el("kpi2Val").textContent = fmtShortK(d.tradeSaveLow) + "-" + fmtShortK(d.tradeSaveHigh);
+          el("kpi3Label").textContent = "FF&E Midpoint";
+          el("kpi3Val").textContent = fmtShortK(d.midFfe);
+          el("feeViewNote").textContent = "London trade-account purchasing (typically 10-25% off retail) paired with transparent BIID procurement management offsets a substantial share of white-glove logistics.";
+        } else {
+          el("kpi1Label").textContent = "Council Consent";
+          el("kpi1Val").textContent = state.heritage === "listed" ? "8-13 wks" : "3-5 wks";
+          el("kpi2Label").textContent = "Licence to Alter";
+          el("kpi2Val").textContent = state.tenure === "leasehold" ? "\u00A34k-\u00A38k" : "N/A";
+          el("kpi3Label").textContent = "Party Wall Guide";
+          el("kpi3Val").textContent = state.service === "concept" ? "Exempt" : "\u00A32.5k-\u00A36k";
+          el("feeViewNote").textContent = "Prime refurbishments across Westminster, RBKC, and Richmond benefit from early Stage 2 pre-application and surveyor coordination before contractor tender.";
+        }
+
+        const specs = [];
+        if (state.joinery) specs.push("Bespoke architectural joinery");
+        if (state.lighting) specs.push("Architectural lighting / Lutron AV");
+        if (state.stone) specs.push("Bookmatched natural stone & spa baths");
+        if (state.turnkeyDress) specs.push("White-glove turnkey dressing & art");
+
+        const brief = [
+          "Boutique Design (Richmond & Prime London) Commission Dossier",
+          "Service Depth: " + d.sv.name,
+          "Footprint: " + state.sqm + " m2 (" + sqft.toLocaleString("en-GB") + " sq ft)",
+          "Borough, Heritage & Tenure: " + d.bo.name + " | " + (state.heritage === "listed" ? "Conservation Area / Listed" : "Non-Listed") + " | " + (state.tenure === "leasehold" ? "Leasehold Mansion Flat" : "Freehold House/Mews"),
+          "FF&E Direction & Craft: " + d.ft.name + " (" + (specs.length ? specs.join(", ") : "Standard scope") + ")",
+          "Total Guide (" + (state.vat === "incl" ? "Incl. 20% UK VAT" : "Excl. VAT") + "): " + fmtGBP(d.totalLow) + " - " + fmtGBP(d.totalHigh),
+          "Ledger Split: Build " + fmtGBP(d.buildLow) + "-" + fmtGBP(d.buildHigh) + " | FF&E " + fmtGBP(d.ffeLow) + "-" + fmtGBP(d.ffeHigh) + " | Studio Fee " + fmtGBP(d.feeLow) + "-" + fmtGBP(d.feeHigh) + " (~" + d.effFeePct + "%, \u00A3" + d.feePerSqmEx + "/m2 ex-VAT)",
+          "RIBA 0-6 Programme: " + d.totalWksLow + "-" + d.totalWksHigh + " weeks (Stage 3 Planning/LTA: " + d.planWks.join("-") + " wks)"
+        ].join("\n");
+
+        state.lastBrief = brief;
+        const subject = encodeURIComponent("London Interior Commission Dossier: " + d.bo.name + " (" + state.sqm + " m2)");
+        const body = encodeURIComponent("Dear Lydia and Boutique Design team,\n\nI prepared an initial commission dossier using your London guide and would welcome a studio presentation:\n\n" + brief + "\n\nPreferred timing:\n");
+        el("emailCta").href = "mailto:Lydia@boutiquedesign.co.uk?subject=" + subject + "&body=" + body;
+
+        document.querySelectorAll("#presetList .showcase-row").forEach((b) => {
+          b.classList.toggle("active", b.dataset.preset === state.preset);
+        });
+        document.querySelectorAll("#serviceList .depth-item").forEach((b) => {
+          b.classList.toggle("active", b.dataset.service === state.service);
+        });
+        document.querySelectorAll("#boroughGrid .matrix-cell").forEach((b) => {
+          b.classList.toggle("active", b.dataset.borough === state.borough);
+        });
+        document.querySelectorAll("#heritageGrid .matrix-cell").forEach((b) => {
+          b.classList.toggle("active", b.dataset.heritage === state.heritage);
+        });
+        document.querySelectorAll("#tenureGrid .matrix-cell").forEach((b) => {
+          b.classList.toggle("active", b.dataset.tenure === state.tenure);
+        });
+        document.querySelectorAll("#ffeTierGrid .matrix-cell").forEach((b) => {
+          b.classList.toggle("active", b.dataset.ffetier === state.ffeTier);
+        });
+        document.querySelectorAll("#vatToggle button").forEach((b) => {
+          b.classList.toggle("active", b.dataset.vat === state.vat);
+        });
+        document.querySelectorAll("#unitToggle button").forEach((b) => {
+          b.classList.toggle("active", b.dataset.unit === state.unit);
+        });
+        document.querySelectorAll("#feeViewTabs .biid-tab").forEach((b) => {
+          const act = b.dataset.feeview === state.feeView;
+          b.classList.toggle("active", act);
+          b.setAttribute("aria-selected", act ? "true" : "false");
+        });
+
+        el("optJoinery").checked = state.joinery;
+        el("optLighting").checked = state.lighting;
+        el("optStone").checked = state.stone;
+        el("optTurnkeyDress").checked = state.turnkeyDress;
+      }
+
+      el("presetList").addEventListener("click", (e) => {
+        const btn = e.target.closest(".showcase-row");
+        if (!btn) return;
+        const p = PRESETS[btn.dataset.preset];
+        if (!p) return;
+        Object.assign(state, p, { preset: btn.dataset.preset });
+        render();
+      });
+
+      el("serviceList").addEventListener("click", (e) => {
+        const btn = e.target.closest(".depth-item");
+        if (!btn) return;
+        state.service = btn.dataset.service;
+        state.preset = "";
+        state.title = "";
+        render();
+      });
+
+      el("boroughGrid").addEventListener("click", (e) => {
+        const btn = e.target.closest(".matrix-cell");
+        if (!btn) return;
+        state.borough = btn.dataset.borough;
+        state.preset = "";
+        state.title = "";
+        render();
+      });
+
+      el("heritageGrid").addEventListener("click", (e) => {
+        const btn = e.target.closest(".matrix-cell");
+        if (!btn) return;
+        state.heritage = btn.dataset.heritage;
+        state.preset = "";
+        render();
+      });
+
+      el("tenureGrid").addEventListener("click", (e) => {
+        const btn = e.target.closest(".matrix-cell");
+        if (!btn) return;
+        state.tenure = btn.dataset.tenure;
+        state.preset = "";
+        render();
+      });
+
+      el("ffeTierGrid").addEventListener("click", (e) => {
+        const btn = e.target.closest(".matrix-cell");
+        if (!btn) return;
+        state.ffeTier = btn.dataset.ffetier;
+        state.preset = "";
+        render();
+      });
+
+      el("sqmSlider").addEventListener("input", (e) => {
+        state.sqm = Number(e.target.value);
+        state.preset = "";
+        state.title = "";
+        render();
+      });
+
+      el("unitToggle").addEventListener("click", (e) => {
+        const btn = e.target.closest("button");
+        if (!btn) return;
+        state.unit = btn.dataset.unit;
+        render();
+      });
+
+      el("vatToggle").addEventListener("click", (e) => {
+        const btn = e.target.closest("button");
+        if (!btn) return;
+        state.vat = btn.dataset.vat;
+        render();
+      });
+
+      el("feeViewTabs").addEventListener("click", (e) => {
+        const btn = e.target.closest(".biid-tab");
+        if (!btn) return;
+        state.feeView = btn.dataset.feeview;
+        render();
+      });
+
+      ["optJoinery", "optLighting", "optStone", "optTurnkeyDress"].forEach((id) => {
+        const map = { optJoinery: "joinery", optLighting: "lighting", optStone: "stone", optTurnkeyDress: "turnkeyDress" };
+        el(id).addEventListener("change", (e) => {
+          state[map[id]] = e.target.checked;
+          state.preset = "";
+          render();
+        });
+      });
+
+      el("copyBtn").addEventListener("click", () => {
+        const text = state.lastBrief || "";
+        const done = () => {
+          el("copyStatus").textContent = "Commission dossier copied to clipboard.";
+          setTimeout(() => { el("copyStatus").textContent = ""; }, 2600);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+        } else {
+          fallbackCopy(text, done);
+        }
+      });
+
+      function fallbackCopy(text, cb) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (_) {}
+        document.body.removeChild(ta);
+        cb();
+      }
+
+      el("printBtn").addEventListener("click", () => window.print());
+
+      render();
+    })();
+  </script>
+</body>
+</html>
